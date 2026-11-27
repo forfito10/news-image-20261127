@@ -1,0 +1,31 @@
+Reading additional input from stdin...
+2026-11-27T01:13:18.736340Z ERROR codex_core::session::session: failed to load skill /root/.codex/skills/drop_mint_watchdog/SKILL.md: missing YAML frontmatter delimited by ---
+2026-11-27T01:13:18.736379Z ERROR codex_core::session::session: failed to load skill /root/.codex/skills/kalos_drop_eligibility/SKILL.md: missing YAML frontmatter delimited by ---
+2026-11-27T01:13:18.736383Z ERROR codex_core::session::session: failed to load skill /root/.codex/skills/opensea-nft/SKILL.md: missing YAML frontmatter delimited by ---
+2026-11-27T01:13:18.736385Z ERROR codex_core::session::session: failed to load skill /root/.codex/skills/opensea_reprice_offers/SKILL.md: missing YAML frontmatter delimited by ---
+2026-11-27T01:13:18.736387Z ERROR codex_core::session::session: failed to load skill /root/.codex/skills/token-snipe/SKILL.md: missing YAML frontmatter delimited by ---
+2026-11-27T01:13:18.736390Z ERROR codex_core::session::session: failed to load skill /root/.codex/skills/wl_join/SKILL.md: missing YAML frontmatter delimited by ---
+OpenAI Codex v0.170.0
+--------
+workdir: /workspace/mf/news27r
+model: nvidia/nemotron-3.5-lightning:free
+provider: openrouter
+approval: never
+sandbox: danger-full-access
+reasoning effort: none
+reasoning summaries: none
+session id: 01a21a90-5d3b-7880-b634-586c84f63876
+--------
+user
+Reply with the single word PONG.
+warning: Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.
+  session-flags: `model_max_output_tokens` is ignored.
+warning: Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.
+  session-flags: `model_max_output_tokens` is ignored.
+warning: Model metadata for `nvidia/nemotron-3.5-lightning:free` not found. Defaulting to fallback metadata; this can degrade performance and cause issues.
+warning: Exceeded skills context budget. All skill descriptions were removed and 40 additional skills were not included in the model-visible skills list.
+codex
+PONG
+tokens used
+31,692
+PONG
